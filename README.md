@@ -1,4 +1,3 @@
-
 # Python Learning Journey
 
 A collection of Python learning exercises and small programs written while developing programming fundamentals.
